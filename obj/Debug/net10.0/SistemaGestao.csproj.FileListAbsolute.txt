@@ -1,0 +1,14 @@
+C:\Users\Vivi\Documents\ADS\SistemaGestao\bin\Debug\net10.0\SistemaGestao.exe
+C:\Users\Vivi\Documents\ADS\SistemaGestao\bin\Debug\net10.0\SistemaGestao.deps.json
+C:\Users\Vivi\Documents\ADS\SistemaGestao\bin\Debug\net10.0\SistemaGestao.runtimeconfig.json
+C:\Users\Vivi\Documents\ADS\SistemaGestao\bin\Debug\net10.0\SistemaGestao.dll
+C:\Users\Vivi\Documents\ADS\SistemaGestao\bin\Debug\net10.0\SistemaGestao.pdb
+C:\Users\Vivi\Documents\ADS\SistemaGestao\obj\Debug\net10.0\SistemaGestao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vivi\Documents\ADS\SistemaGestao\obj\Debug\net10.0\SistemaGestao.AssemblyInfoInputs.cache
+C:\Users\Vivi\Documents\ADS\SistemaGestao\obj\Debug\net10.0\SistemaGestao.AssemblyInfo.cs
+C:\Users\Vivi\Documents\ADS\SistemaGestao\obj\Debug\net10.0\SistemaGestao.csproj.CoreCompileInputs.cache
+C:\Users\Vivi\Documents\ADS\SistemaGestao\obj\Debug\net10.0\SistemaGestao.dll
+C:\Users\Vivi\Documents\ADS\SistemaGestao\obj\Debug\net10.0\refint\SistemaGestao.dll
+C:\Users\Vivi\Documents\ADS\SistemaGestao\obj\Debug\net10.0\SistemaGestao.pdb
+C:\Users\Vivi\Documents\ADS\SistemaGestao\obj\Debug\net10.0\SistemaGestao.genruntimeconfig.cache
+C:\Users\Vivi\Documents\ADS\SistemaGestao\obj\Debug\net10.0\ref\SistemaGestao.dll
